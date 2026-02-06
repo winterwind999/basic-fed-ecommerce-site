@@ -1,0 +1,21 @@
+.footer-info {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.footer-info h2 {
+  color: #333;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-info p {
+  color: #666;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}

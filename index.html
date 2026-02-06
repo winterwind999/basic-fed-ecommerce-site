@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopkey Philippines</title>
+    <link rel="stylesheet" href="/css/nav.css" />
+    <link rel="stylesheet" href="/css/carousel.css" />
+    <link rel="stylesheet" href="/css/categories.css" />
+    <link rel="stylesheet" href="/css/flash-sale.css" />
+    <link rel="stylesheet" href="/css/promo.css" />
+    <link rel="stylesheet" href="/css/products.css" />
+    <link rel="stylesheet" href="/css/footer-info.css" />
+    <link rel="stylesheet" href="/css/footer.css" />
+    <link rel="stylesheet" href="/css/cart-sidebar.css" />
+    <link rel="stylesheet" href="/css/index.css" />
+  </head>
+  <body>
+    <nav>
+      <!-- Top Banner -->
+      <div class="top-banner">
+        <div class="top-banner-content">
+          <div>
+            <span>Free Shipping with min. spend ₱299</span>
+          </div>
+          <div class="top-banner-links">
+            <a href="#">Download</a>
+            <a href="#">Follow us on FB & IG</a>
+            <a href="#"><b>Sign Up</b></a>
+            <a href="#"><b>Log In</b></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Header -->
+      <div class="header">
+        <div class="header-content">
+          <div class="header-top">
+            <div class="logo">Shopkey</div>
+            <div class="search-bar">
+              <div class="search-container">
+                <input
+                  type="text"
+                  class="search-input"
+                  placeholder="Search in Shopkey"
+                />
+                <button class="search-button">🔍</button>
+              </div>
+            </div>
+            <div class="cart-icon">
+              🛒
+              <span class="cart-badge">0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="carousel-section">
+      <div class="carousel">
+        <div class="carousel-track">
+          <div class="slide active">
+            <img src="/assets/carousel/carousel1.webp" alt="carousel 1" />
+          </div>
+          <div class="slide">
+            <img src="/assets/carousel/carousel2.webp" alt="carousel 2" />
+          </div>
+          <div class="slide">
+            <img src="/assets/carousel/carousel3.webp" alt="carousel 3" />
+          </div>
+          <div class="slide">
+            <img src="/assets/carousel/carousel4.webp" alt="carousel 4" />
+          </div>
+          <div class="slide">
+            <img src="/assets/carousel/carousel5.webp" alt="carousel 5" />
+          </div>
+          <div class="slide">
+            <img src="/assets/carousel/carousel6.webp" alt="carousel 6" />
+          </div>
+          <div class="slide">
+            <img src="/assets/carousel/carousel7.webp" alt="carousel 7" />
+          </div>
+          <div class="slide">
+            <img src="/assets/carousel/carousel8.webp" alt="carousel 8" />
+          </div>
+          <div class="slide">
+            <img src="/assets/carousel/carousel9.webp" alt="carousel 9" />
+          </div>
+          <div class="slide">
+            <img src="/assets/carousel/carousel10.webp" alt="carousel 10" />
+          </div>
+        </div>
+        <button class="arrow left">&#10094;</button>
+        <button class="arrow right">&#10095;</button>
+        <div class="dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <div class="categories-section">
+      <div class="categories-title">Categories</div>
+      <div class="categories-grid">
+        <a href="#" class="category-card">
+          <div class="category-image">👕</div>
+          <div class="category-name">Men's Wear</div>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-image">👗</div>
+          <div class="category-name">Women's Wear</div>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-image">📱</div>
+          <div class="category-name">Mobile</div>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-image">💻</div>
+          <div class="category-name">Electronics</div>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-image">🏠</div>
+          <div class="category-name">Home</div>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-image">💄</div>
+          <div class="category-name">Beauty</div>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-image">👶</div>
+          <div class="category-name">Baby</div>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-image">🎮</div>
+          <div class="category-name">Gaming</div>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-image">⚽</div>
+          <div class="category-name">Sports</div>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-image">🧺</div>
+          <div class="category-name">Groceries</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Flash Sale -->
+    <div class="flash-sale">
+      <div class="section-header">
+        <div class="section-title">Flash Sale</div>
+        <div class="timer">
+          <span class="timer-box" id="hours">00</span>:
+          <span class="timer-box" id="minutes">00</span>:
+          <span class="timer-box" id="seconds">00</span>
+        </div>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-image">💄</div>
+          <div class="product-price">₱99</div>
+          <div class="product-sold">234 sold</div>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 45%">SOLD 45%</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">⌚</div>
+          <div class="product-price">₱199</div>
+          <div class="product-sold">456 sold</div>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 67%">SOLD 67%</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">👟</div>
+          <div class="product-price">₱299</div>
+          <div class="product-sold">189 sold</div>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 46%">SOLD 46%</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">💅</div>
+          <div class="product-price">₱149</div>
+          <div class="product-sold">567 sold</div>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 89%">SOLD 89%</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">📱</div>
+          <div class="product-price">₱499</div>
+          <div class="product-sold">234 sold</div>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 54%">SOLD 54%</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">🎧</div>
+          <div class="product-price">₱399</div>
+          <div class="product-sold">345 sold</div>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 71%">SOLD 71%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Promo Banners -->
+    <div class="promo-section">
+      <div class="promo-card">
+        <div class="promo-image">LOWEST</div>
+      </div>
+      <div class="promo-card">
+        <div
+          class="promo-image"
+          style="background: linear-gradient(135deg, #4a90e2, #357abd)"
+        >
+          PRICE
+        </div>
+      </div>
+      <div class="promo-card">
+        <div
+          class="promo-image"
+          style="background: linear-gradient(135deg, #e91e63, #c2185b)"
+        >
+          TODAY
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Sections -->
+    <div class="product-section">
+      <div class="product-section-title">Shopkey SAVER</div>
+      <div class="product-section-grid">
+        <div class="large-product-card">
+          <div class="large-product-image">👕</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Cotton T-Shirt Plain Basic Tee Unisex
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱89</div>
+              <div class="discount-badge">-50%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">📱</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Phone Case Transparent Shockproof Cover
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱49</div>
+              <div class="discount-badge">-60%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">💄</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Lipstick Matte Long Lasting Waterproof
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱129</div>
+              <div class="discount-badge">-40%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">👟</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Running Shoes Comfortable Sports Sneakers
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱399</div>
+              <div class="discount-badge">-45%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">🎧</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Wireless Earbuds Bluetooth 5.0 Earphones
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱299</div>
+              <div class="discount-badge">-55%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">⌚</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Smart Watch Fitness Tracker Heart Rate
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱599</div>
+              <div class="discount-badge">-50%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- More Products -->
+    <div class="product-section">
+      <div class="product-section-title">Recommended Products</div>
+      <div class="product-section-grid">
+        <div class="large-product-card">
+          <div class="large-product-image">🍜</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Instant Noodles Pack of 10 Assorted Flavors
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱199</div>
+              <div class="discount-badge">-30%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">🧴</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Shampoo Anti-Dandruff Hair Care 500ml
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱149</div>
+              <div class="discount-badge">-35%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">🎒</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Backpack Large Capacity School Bag Travel
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱349</div>
+              <div class="discount-badge">-40%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">🕶️</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Sunglasses UV Protection Polarized Lens
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱199</div>
+              <div class="discount-badge">-45%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">🧸</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Stuffed Toy Plush Bear Soft Huggable Gift
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱249</div>
+              <div class="discount-badge">-50%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">📚</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Notebook Set A5 Ruled Pages Pack of 5
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱99</div>
+              <div class="discount-badge">-35%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">🔦</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              LED Flashlight Rechargeable High Power
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱299</div>
+              <div class="discount-badge">-40%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">🍵</div>
+          <div class="large-product-info">
+            <div class="product-name">Tea Set Ceramic Teapot with 4 Cups</div>
+            <div class="product-footer">
+              <div class="product-price">₱449</div>
+              <div class="discount-badge">-35%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">🧹</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Mop with Bucket Spin Dry Cleaning Set
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱399</div>
+              <div class="discount-badge">-45%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">🎨</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Art Supplies Set Paint Brushes Canvas
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱599</div>
+              <div class="discount-badge">-50%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">🔌</div>
+          <div class="large-product-info">
+            <div class="product-name">Extension Cord 3 Outlets 2 USB Ports</div>
+            <div class="product-footer">
+              <div class="product-price">₱249</div>
+              <div class="discount-badge">-40%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+        <div class="large-product-card">
+          <div class="large-product-image">🧴</div>
+          <div class="large-product-info">
+            <div class="product-name">
+              Hand Sanitizer 500ml Antibacterial Gel
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₱89</div>
+              <div class="discount-badge">-35%</div>
+            </div>
+            <button class="product-add-to-cart">Add to cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Info -->
+    <div class="footer-info">
+      <h2>Buy and Sell on Shopkey Philippines</h2>
+      <p>
+        Shopkey is a leading online shopping platform in the Philippines,
+        offering a wide range of products from electronics to fashion, beauty,
+        home & living, and more. With millions of products available, you can
+        find everything you need at great prices.
+      </p>
+
+      <h2>Experience e-Shopping with Shopkey Philippines</h2>
+      <p>
+        Shopkey guarantees quality products and shopping safety with secure
+        payment methods. Enjoy free shipping on selected items, exclusive deals,
+        flash sales, and more. Shop anytime, anywhere with the Shopkey app
+        available on iOS and Android.
+      </p>
+
+      <h2>Best Deals, Best Prices, Best Rewards on Shopkey Philippines</h2>
+      <p>
+        Get the best deals and discounts on Shopkey. From flash sales to
+        exclusive deals, there's always something for everyone. Earn Shopkey
+        coins with every purchase and use them on your next order. Join Shopkey
+        today and experience the joy of online shopping!
+      </p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="footer-content">
+        <div class="footer-column">
+          <h4>Customer Service</h4>
+          <a href="#">Help Center</a>
+          <a href="#">How to Buy</a>
+          <a href="#">Shipping & Delivery</a>
+          <a href="#">Return & Refund</a>
+          <a href="#">Contact Us</a>
+          <a href="#">Warranty Policy</a>
+        </div>
+        <div class="footer-column">
+          <h4>About Shopkey</h4>
+          <a href="#">About Us</a>
+          <a href="#">Shopkey Blog</a>
+          <a href="#">Shopkey Careers</a>
+          <a href="#">Shopkey Policies</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Shopkey Mall</a>
+        </div>
+        <div class="footer-column">
+          <h4>Payment</h4>
+          <div class="payment-methods">
+            <div class="payment-icon">VISA</div>
+            <div class="payment-icon">MC</div>
+            <div class="payment-icon">JCB</div>
+            <div class="payment-icon">AMEX</div>
+            <div class="payment-icon">COD</div>
+            <div class="payment-icon">IPay88</div>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Follow Us</h4>
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">YouTube</a>
+        </div>
+        <div class="footer-column">
+          <h4>Shopkey App</h4>
+          <a href="#">Download on App Store</a>
+          <a href="#">Get it on Google Play</a>
+          <a href="#">Explore on AppGallery</a>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Shopkey. All Rights Reserved.</div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3>Shopping Cart (<span id="cartItemCount">0</span>)</h3>
+        <button class="close-cart" id="closeCart">✕</button>
+      </div>
+      <div class="cart-items" id="cartItemsContainer">
+        <div class="cart-empty">
+          <div class="cart-empty-icon">🛒</div>
+          <div class="cart-empty-text">Your cart is empty</div>
+        </div>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-vat">
+          <span>VAT Tax (5%)</span>
+          <span>₱<span id="vatAmount">0</span></span>
+        </div>
+        <div class="cart-shipping">
+          <span>Shipping (10%)</span>
+          <span>₱<span id="shippingAmount">0</span></span>
+        </div>
+        <div class="cart-subtotal">
+          <span>Subtotal (<span id="totalItems">0</span> items)</span>
+          <span>₱<span id="subtotalAmount">0</span></span>
+        </div>
+        <div class="cart-total">
+          <span class="cart-total-label">Total</span>
+          <span class="cart-total-amount"
+            >₱<span id="totalAmount">0</span></span
+          >
+        </div>
+        <button class="checkout-btn" id="checkoutBtn" disabled>
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+
+    <script src="/js/carousel.js"></script>
+    <script src="/js/flashSale.js"></script>
+    <script src="/js/shoppingCart.js"></script>
+  </body>
+</html>
